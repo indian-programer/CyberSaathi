@@ -1,0 +1,6 @@
+id,question,answer,tags,created_at
+1,What is a strong password?,A strong password has 12+ characters with mix of letters, numbers, symbols.,password,security,2025-01-01
+2,How to recognize phishing emails?,Phishing emails ask for urgent action, suspicious links, wrong spelling.,phishing,email,2025-01-01
+3,What is 2FA?,Two-factor authentication adds OTP or code to secure login.,2fa,authentication,2025-01-01
+4,How to keep children safe online?,Use parental controls, teach privacy, monitor activity.,children,safety,2025-01-01
+5,What should I do if my account is hacked?,Change password immediately, enable 2FA, review activity.,hacked,account,2025-01-01
